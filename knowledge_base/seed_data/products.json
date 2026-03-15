@@ -1,0 +1,165 @@
+[
+  {
+    "id": "SKU-1001",
+    "name": "Patagonia Torrentshell 3L Rain Jacket",
+    "category": "outerwear",
+    "brand": "Patagonia",
+    "price": 149.00,
+    "sale_price": null,
+    "in_stock": true,
+    "rating": 4.7,
+    "review_count": 2341,
+    "attributes": {
+      "waterproof": true,
+      "material": "Gore-Tex 3-layer",
+      "weight_oz": 11.8,
+      "use_case": ["hiking", "trail running", "travel"],
+      "available_colors": ["black", "navy", "forest green"],
+      "available_sizes": ["XS", "S", "M", "L", "XL", "XXL"]
+    },
+    "description": "The Torrentshell 3L is Patagonia's most-trusted waterproof rain jacket for outdoor adventures. The 3-layer Gore-Tex construction provides exceptional waterproof breathability, keeping you dry in heavy rain while remaining comfortable during aerobic activity. Fully seam-sealed with a DWR finish, adjustable hood, and packs into its own chest pocket.",
+    "tags": ["waterproof", "rain jacket", "outdoor", "hiking", "breathable", "packable"]
+  },
+  {
+    "id": "SKU-1002",
+    "name": "NutriBullet Pro 900 Series Blender",
+    "category": "kitchen_appliances",
+    "brand": "NutriBullet",
+    "price": 79.99,
+    "sale_price": 59.99,
+    "in_stock": true,
+    "rating": 4.5,
+    "review_count": 8920,
+    "attributes": {
+      "wattage": 900,
+      "cup_capacity_oz": 32,
+      "blade_type": "stainless steel extractor",
+      "dishwasher_safe": true,
+      "use_case": ["smoothies", "shakes", "meal prep"]
+    },
+    "description": "The NutriBullet Pro 900 is the gold standard personal blender for smoothies and nutrition shakes. The 900-watt motor and cyclonic action breaks down fruits, vegetables, and seeds into smooth, nutrient-dense drinks. The 32 oz cup is perfect for single-serve smoothies, and the flip-top to-go lid makes it easy to take your drink on the road.",
+    "tags": ["blender", "smoothie", "personal blender", "kitchen", "healthy eating"]
+  },
+  {
+    "id": "SKU-1003",
+    "name": "Apple MacBook Pro 14-inch M3 Pro",
+    "category": "laptops",
+    "brand": "Apple",
+    "price": 1999.00,
+    "sale_price": null,
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 4512,
+    "attributes": {
+      "processor": "Apple M3 Pro",
+      "ram_gb": 18,
+      "storage_gb": 512,
+      "display_inches": 14.2,
+      "battery_life_hours": 18,
+      "weight_lbs": 3.5
+    },
+    "description": "The MacBook Pro 14-inch with M3 Pro chip delivers exceptional performance for professional workflows. ProMotion technology with up to 120Hz adaptive refresh rate, a 3024x1964 Liquid Retina XDR display, and up to 18 hours of battery life make it the ultimate portable workstation. Supports Thunderbolt 4, HDMI, SD card, and MagSafe 3.",
+    "tags": ["laptop", "macbook", "apple", "computer", "professional", "m3"]
+  },
+  {
+    "id": "SKU-1004",
+    "name": "Osprey Farpoint 40 Travel Backpack",
+    "category": "bags",
+    "brand": "Osprey",
+    "price": 160.00,
+    "sale_price": null,
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 3890,
+    "attributes": {
+      "capacity_liters": 40,
+      "weight_lbs": 2.8,
+      "laptop_compartment_inches": 15,
+      "carry_on_compliant": true,
+      "use_case": ["travel", "hiking", "backpacking", "commute"]
+    },
+    "description": "The Osprey Farpoint 40 is the ultimate carry-on travel backpack. At 40 liters, it meets most airline carry-on size requirements while offering generous packing space. Features a padded laptop sleeve for 15-inch computers, harness and hip belt that stow away for airport transit, and Osprey's All Mighty Guarantee for lifetime repairs.",
+    "tags": ["backpack", "travel bag", "laptop bag", "carry-on", "hiking pack"]
+  },
+  {
+    "id": "SKU-1005",
+    "name": "Sony WH-1000XM5 Wireless Noise Cancelling Headphones",
+    "category": "audio",
+    "brand": "Sony",
+    "price": 349.99,
+    "sale_price": 279.99,
+    "in_stock": false,
+    "rating": 4.8,
+    "review_count": 12300,
+    "attributes": {
+      "anc": true,
+      "battery_life_hours": 30,
+      "connection": "Bluetooth 5.2",
+      "microphones": 8,
+      "foldable": false,
+      "weight_oz": 8.8
+    },
+    "description": "The industry-leading noise canceling headphones with best-in-class call quality. Sony's Integrated Processor V1 enables two chips to work in tandem for outstanding noise canceling. With up to 30 hours battery life and quick charging (3 minutes for 3 hours), the WH-1000XM5 is built for all-day listening. Available in Midnight Black and Platinum Silver.",
+    "tags": ["headphones", "noise cancelling", "wireless", "sony", "audio", "anc"]
+  },
+  {
+    "id": "SKU-1006",
+    "name": "Coleman Sundome 4-Person Camping Tent",
+    "category": "outdoor_camping",
+    "brand": "Coleman",
+    "price": 89.99,
+    "sale_price": null,
+    "in_stock": true,
+    "rating": 4.3,
+    "review_count": 7841,
+    "attributes": {
+      "capacity_persons": 4,
+      "setup_time_minutes": 10,
+      "waterproof": true,
+      "weight_lbs": 9.9,
+      "season": "3-season"
+    },
+    "description": "The Coleman Sundome tent offers reliable shelter for family camping trips and weekend getaways. The dome design sheds rain and wind effectively, with a 1000mm waterproofing rating on the fly. Sets up in under 10 minutes with color-coded poles and clip system. Includes one large door, two windows, and a ground vent for ventilation.",
+    "tags": ["tent", "camping", "outdoor", "4-person", "family camping", "waterproof"]
+  },
+  {
+    "id": "SKU-1007",
+    "name": "Vitamix 5200 Professional Grade Blender",
+    "category": "kitchen_appliances",
+    "brand": "Vitamix",
+    "price": 449.99,
+    "sale_price": null,
+    "in_stock": true,
+    "rating": 4.9,
+    "review_count": 5612,
+    "attributes": {
+      "wattage": 1440,
+      "capacity_oz": 64,
+      "variable_speeds": 10,
+      "dishwasher_safe": false,
+      "use_case": ["smoothies", "hot soups", "nut butters", "ice cream", "professional"]
+    },
+    "description": "The Vitamix 5200 is the professional-grade blender trusted by chefs and health enthusiasts worldwide. With a 1440-watt motor and aircraft-grade stainless steel blades, it can blend anything from frozen fruits to hot soups. Variable 10-speed settings give you precision control. Comes with a full 7-year warranty.",
+    "tags": ["blender", "professional blender", "vitamix", "high-power", "smoothie", "kitchen"]
+  },
+  {
+    "id": "SKU-1008",
+    "name": "YETI Rambler 30 oz Tumbler",
+    "category": "drinkware",
+    "brand": "YETI",
+    "price": 38.00,
+    "sale_price": null,
+    "in_stock": true,
+    "rating": 4.8,
+    "review_count": 15200,
+    "attributes": {
+      "capacity_oz": 30,
+      "insulation": "double-wall vacuum",
+      "material": "18/8 stainless steel",
+      "dishwasher_safe": true,
+      "lid_type": "MagSlider"
+    },
+    "description": "The YETI Rambler 30 oz Tumbler is built for wherever the day takes you. Double-wall vacuum insulation keeps drinks cold for hours and hot drinks sizzling. The MagSlider Lid is easy to use and reduces splashes. Kitchen-grade stainless steel won't retain flavors or scents.",
+    "tags": ["tumbler", "yeti", "insulated", "drinkware", "water bottle", "travel mug"]
+  }
+]

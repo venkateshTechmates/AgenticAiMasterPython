@@ -1,0 +1,44 @@
+[
+  {
+    "id": "policy-returns-001",
+    "title": "Return & Refund Policy",
+    "category": "returns",
+    "content": "We accept returns within 30 days of delivery for most items. Items must be in original, unused condition with all original packaging and tags attached. To initiate a return, contact our support team or use the self-service return portal in your account dashboard. Once we receive your return, refunds are processed within 5-7 business days to your original payment method. Exchanges are processed within 3-5 business days. Non-returnable items include: final sale items marked as non-returnable, digital downloads, personalized or custom items, and perishable goods. Items purchased during special promotions may have modified return windows as noted in the promotion terms. If your item arrived damaged or defective, we will provide a prepaid return label at no cost.",
+    "agent_scope": ["support_agent", "order_agent"]
+  },
+  {
+    "id": "policy-shipping-001",
+    "title": "Shipping Policy",
+    "category": "shipping",
+    "content": "We offer multiple shipping options at checkout. Standard shipping (5-7 business days) is free on orders over $50, or $5.99 for orders under $50. Expedited shipping (2-3 business days) is $9.99. Overnight shipping (next business day) is $19.99. Orders placed before 2PM EST on business days ship the same day. We ship to all 50 US states and US territories. International shipping is available to 30+ countries; rates and delivery times vary by destination. Free standard shipping applies to domestic US orders only. Shipping estimates are provided at checkout. During peak holiday periods (Nov 15 - Dec 31), add 1-2 additional days to estimates. We are not responsible for delays caused by carrier issues, weather events, or customs processing.",
+    "agent_scope": ["support_agent", "order_agent"]
+  },
+  {
+    "id": "policy-warranty-001",
+    "title": "Warranty Policy",
+    "category": "warranty",
+    "content": "Product warranties vary by manufacturer. Most electronics carry a 1-year manufacturer warranty covering defects in materials and workmanship. Extended warranties of 2 or 3 years are available for purchase on eligible electronics. Outdoor gear from brands like Patagonia and Osprey may carry lifetime or multi-year warranties — please refer to the product page for brand-specific warranty terms. Warranties do not cover accidental damage, wear and tear, water damage (unless device is rated waterproof), or damage caused by misuse. To file a warranty claim, contact our support team with your order number, proof of purchase, and a description of the defect. We will coordinate the warranty process with the manufacturer on your behalf.",
+    "agent_scope": ["support_agent", "catalog_agent"]
+  },
+  {
+    "id": "policy-pricing-001",
+    "title": "Price Match Policy",
+    "category": "pricing",
+    "content": "We offer price matching for identical items sold by major competing retailers. To request a price match, contact customer support with a link to the competitor's current, in-stock listing at the lower price. Price matching applies to the exact same item (same model, color, size, and SKU). We do not match prices from auction sites (eBay, etc.), flash sale sites, or marketplace sellers. Price matches are valid for up to 14 days after your purchase date. We reserve the right to limit price matching to reasonable quantities. Promotional bundle prices, loyalty reward redemptions, and gift card values are excluded from price matching.",
+    "agent_scope": ["pricing_agent", "support_agent"]
+  },
+  {
+    "id": "policy-privacy-001",
+    "title": "Privacy & Data Policy",
+    "category": "privacy",
+    "content": "We collect personal information to process orders, provide customer support, and improve our services. Data collected includes: name, email, shipping address, payment method (tokenized — we never store full card numbers), browsing and purchase history, and device information. We do not sell your personal data to third parties. We share data only with service providers essential to order fulfillment (shipping carriers, payment processors) under strict data processing agreements. You have the right to request a copy of your data, correct inaccurate data, or request deletion of your account and associated data. GDPR-protected residents of the European Union and CCPA-protected California residents have additional rights as outlined in our full Privacy Policy. All data is encrypted in transit and at rest.",
+    "agent_scope": ["support_agent"]
+  },
+  {
+    "id": "policy-payments-001",
+    "title": "Payment & Security Policy",
+    "category": "payments",
+    "content": "We accept Visa, Mastercard, American Express, Discover, PayPal, Apple Pay, Google Pay, and Shop Pay. All transactions are secured with TLS encryption. We are PCI-DSS Level 1 compliant — the highest level of payment security certification. Card numbers are tokenized immediately upon entry and are never stored in our systems. For high-value orders, additional identity verification may be required. In case of a declined payment, please verify your billing address matches your card on file, ensure sufficient funds, or contact your card issuer. We do not accept cash, checks, or money orders.",
+    "agent_scope": ["support_agent", "pricing_agent"]
+  }
+]

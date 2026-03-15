@@ -1,0 +1,58 @@
+[
+  {
+    "id": "faq-001",
+    "category": "returns",
+    "question": "How do I return an item?",
+    "answer": "To return an item, log into your account and navigate to Order History. Select the order, click 'Return Item', and follow the prompts. You will receive a prepaid shipping label by email within 1 hour. Pack the item securely, attach the label, and drop it off at any UPS or FedEx location. Refunds are issued within 5-7 business days after we receive the return.",
+    "agent_scope": ["support_agent", "order_agent"]
+  },
+  {
+    "id": "faq-002",
+    "category": "orders",
+    "question": "How do I track my order?",
+    "answer": "Once your order ships, you will receive a shipping confirmation email with a tracking number. You can also track your order by logging into your account and visiting Order History. Click on your order and select 'Track Package'. Real-time carrier tracking is available for FedEx, UPS, and USPS shipments.",
+    "agent_scope": ["support_agent", "order_agent"]
+  },
+  {
+    "id": "faq-003",
+    "category": "account",
+    "question": "How do I reset my password?",
+    "answer": "To reset your password, click 'Forgot Password' on the login page. Enter the email address associated with your account and click 'Send Reset Link'. Check your email for a link to create a new password. The link expires in 24 hours. If you do not see the email, check your spam folder or contact support.",
+    "agent_scope": ["support_agent"]
+  },
+  {
+    "id": "faq-004",
+    "category": "payments",
+    "question": "Is it safe to use my credit card on your site?",
+    "answer": "Yes, absolutely. We use TLS encryption for all transactions and are PCI-DSS Level 1 certified. Your card number is tokenized immediately and is never stored in our systems. Look for the padlock icon in your browser's address bar to confirm the secure connection.",
+    "agent_scope": ["support_agent"]
+  },
+  {
+    "id": "faq-005",
+    "category": "shipping",
+    "question": "Do you offer free shipping?",
+    "answer": "Yes! Standard shipping is free on all domestic US orders over $50. For orders under $50, standard shipping is $5.99. Expedited and overnight shipping options are also available at checkout for an additional fee.",
+    "agent_scope": ["support_agent", "order_agent"]
+  },
+  {
+    "id": "faq-006",
+    "category": "promotions",
+    "question": "How do I apply a coupon code?",
+    "answer": "To apply a coupon, add items to your cart and proceed to checkout. On the checkout page, look for the 'Promo Code' or 'Coupon Code' field. Enter your code and click 'Apply'. The discount will be reflected in your order total. Only one coupon code may be applied per order. Coupons cannot be combined with other promotions unless otherwise stated.",
+    "agent_scope": ["pricing_agent", "support_agent"]
+  },
+  {
+    "id": "faq-007",
+    "category": "products",
+    "question": "Are your products covered by a warranty?",
+    "answer": "Most products come with a manufacturer warranty. Electronics typically carry a 1-year warranty. Premium outdoor brands like Patagonia offer lifetime warranties on their gear. Check the individual product page for specific warranty terms. Extended warranty plans are available for eligible electronics.",
+    "agent_scope": ["support_agent", "catalog_agent"]
+  },
+  {
+    "id": "faq-008",
+    "category": "orders",
+    "question": "Can I modify or cancel my order?",
+    "answer": "Orders can be modified or cancelled within 1 hour of placement, before they enter our fulfillment pipeline. To cancel or modify, contact support immediately or use the 'Cancel Order' button in your Order History. After 1 hour, orders typically cannot be changed. If the order has shipped, you will need to initiate a return once it arrives.",
+    "agent_scope": ["support_agent", "order_agent"]
+  }
+]

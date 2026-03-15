@@ -1,0 +1,73 @@
+[
+  {
+    "order_id": "8892",
+    "user_id": "u_12345",
+    "status": "in_transit",
+    "placed_at": "2026-02-18T10:22:00Z",
+    "shipped_at": "2026-02-19T08:45:00Z",
+    "estimated_delivery": "2026-02-27T23:59:00Z",
+    "carrier": "FedEx",
+    "tracking_number": "7489234712843",
+    "delay_reason": "Weather-related delay in Denver hub",
+    "items": [
+      {
+        "sku": "SKU-1001",
+        "name": "Patagonia Torrentshell 3L Rain Jacket",
+        "qty": 1,
+        "price": 149.00,
+        "size": "M",
+        "color": "navy"
+      }
+    ],
+    "subtotal": 149.00,
+    "shipping_cost": 0.00,
+    "total": 149.00,
+    "shipping_address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "98101"
+    }
+  },
+  {
+    "order_id": "7741",
+    "user_id": "u_12345",
+    "status": "delivered",
+    "placed_at": "2026-02-14T15:00:00Z",
+    "shipped_at": "2026-02-15T09:00:00Z",
+    "delivered_at": "2026-02-20T14:30:00Z",
+    "carrier": "UPS",
+    "tracking_number": "1Z8AR8220394718203",
+    "items": [
+      {
+        "sku": "SKU-1003",
+        "name": "Apple MacBook Pro 14-inch M3 Pro",
+        "qty": 1,
+        "price": 1999.00
+      }
+    ],
+    "subtotal": 1999.00,
+    "shipping_cost": 0.00,
+    "total": 1999.00
+  },
+  {
+    "order_id": "7809",
+    "user_id": "u_12345",
+    "status": "out_for_delivery",
+    "placed_at": "2026-02-23T09:10:00Z",
+    "shipped_at": "2026-02-23T18:00:00Z",
+    "estimated_delivery": "2026-02-24T20:00:00Z",
+    "carrier": "USPS",
+    "tracking_number": "9400111899225318441322",
+    "items": [
+      {
+        "sku": "SKU-KBD-001",
+        "name": "Logitech MX Keys Keyboard",
+        "qty": 1,
+        "price": 109.99
+      }
+    ],
+    "subtotal": 109.99,
+    "shipping_cost": 5.99,
+    "total": 115.98
+  }
+]
